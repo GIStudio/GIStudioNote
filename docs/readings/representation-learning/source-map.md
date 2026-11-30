@@ -1,6 +1,6 @@
 # 表征学习专题：问题覆盖与来源
 
-核验日期：2026-11-18。目录位于 `content/AI/GenAI/Representation-Learning/`。主文 `index.md` 以同词异义为贯穿场景，独立讲完表征的学习、计算、读出、验证、迁移和生成。独立文章只展开查表与离散码、权重绑定推导、探针控制任务、LoRA 的矩阵预算和潜扩散实现。表中来源是正式出版文本或作者报告；实现条件另查对应项目文档。
+核验日期：2026-11-18；最后补充：2026-11-30。目录位于 `content/AI/GenAI/Representation-Learning/`。主文 `index.md` 以同词异义为贯穿场景，独立讲完表征的学习、计算、读出、验证、迁移和生成。独立文章展开具体机制与对照。表中来源包括正式出版文本、作者报告和课程材料；实现条件另查对应项目文档。
 
 | 正文 | 覆盖的问题 | 来源与位置 |
 | --- | --- | --- |
@@ -11,7 +11,9 @@
 | `probing-and-fine-tuning` | 换输出头能读到什么？可读是否意味着模型用过？冻结、线性探针、部分和全量微调以及 PEFT 怎样区分？ | [BERT](https://aclanthology.org/N19-1423.pdf)，§3、§5.3；[控制任务](https://aclanthology.org/D19-1275.pdf)，§3；[因果中介分析](https://proceedings.neurips.cc/paper_files/paper/2020/file/92650b2e92217715fe312e6fa7b90d82-Paper.pdf)，§3–4；[LoRA](https://openreview.net/pdf?id=nZeVKeeFYf9)，§4。 |
 | `lora-low-rank-updates` | LoRA 加的是哪块参数、会不会多一层？4096 × 4096 对应单块还是全网？每块如何联合训练？低秩、合并与适配器如何理解？ | [LoRA](https://openreview.net/pdf?id=nZeVKeeFYf9)，§4.1、§4.2 与 §7（初始化、缩放、合并、目标投影与秩）；[GQA](https://aclanthology.org/2023.emnlp-main.298.pdf)，§2–3；[瓶颈适配器](https://proceedings.mlr.press/v97/houlsby19a/houlsby19a.pdf)，§3、图 2；[软提示](https://aclanthology.org/2021.emnlp-main.243.pdf)，§2、图 1；[PEFT 文档](https://huggingface.co/docs/peft/v0.21.0/package_reference/lora)（合并行为）。 |
 | `representations-in-generative-models` | 文本续写为什么要读上下文？图像怎样编码、在潜网格去噪、再解码？生成质量能否说明下游可读性？ | [Transformer](https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf)，§§3.1、3.4；[GPT-2](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)，§§2、2.3、3.1；[LDM](https://openaccess.thecvf.com/content/CVPR2022/papers/Rombach_High-Resolution_Image_Synthesis_With_Latent_Diffusion_Models_CVPR_2022_paper.pdf)，§§3.1–3.3、图 3、§4.1 图 5，其压缩观察限定在原实验。 |
+| `representation-vs-density-estimation` | 密度值与区间概率；建模变量与任务所需信息；可逆模型里密度与表征并存。 | [概率密度课程](https://www.probabilitycourse.com/chapter4/4_1_1_pdf.php) §4.1.1；[Real NVP 会议论文](https://www.bengio.abracadoudou.com/cv/publications/pdf/dinh_2017_iclr.pdf) §3.1 式 (2)–(3) 与图 1；[LDM](https://openaccess.thecvf.com/content/CVPR2022/papers/Rombach_High-Resolution_Image_Synthesis_With_Latent_Diffusion_Models_CVPR_2022_paper.pdf) §3.1；[SimCLR](https://proceedings.mlr.press/v119/chen20j/chen20j.pdf) §§2、4.2。 |
+| `contrastive-learning-simclr` | 视图配对、批内负样本、余弦相似度和温度、编码器和投影头的区别；数据增强与类别可读性。 | [SimCLR](https://proceedings.mlr.press/v119/chen20j/chen20j.pdf) §2、式 (1)、图 2 与算法 1（正负样本、默认设置），§3.1 与图 5–6（裁剪与颜色捷径），§4.2 与表 3（同为 2048 维的彩色／灰度探测：99.3% 与 97.4%；不能外推到像素恢复）。 |
 
-`bank` 的例句、词表编号和 softmax 数值是教学示例，不是实际模型输出。独立文章中的 LoRA 小矩阵、潜网格尺寸和探针对照同样用于教学，不是复现实验。LoRA 正式会议题录采用 OpenReview；公式与实验位置核对的是[作者预印本 PDF](https://arxiv.org/pdf/2106.09685v2)。
+`bank` 的例句、词表编号和 softmax 数值是教学示例，不是实际模型输出。独立文章中的 LoRA 小矩阵、潜网格尺寸、蘸酱甜度和猫狗小批次同样用于教学；甜度算例的密度为 2，区间宽为 0.05，概率为 0.10。新增两篇分别说明估计分布和配对训练，均可独立读完；未复训 SimCLR 或测量像素重建能力。LoRA 正式会议题录采用 OpenReview；公式与实验位置核对的是[作者预印本 PDF](https://arxiv.org/pdf/2106.09685v2)。
 
 原 `what-is-a-representation` 和 `forward-pass-and-readouts` 已合入主文；旧路由由主文别名接续。主文包含每个外链所涉及的核心结论，独立文章不承担必读步骤。
