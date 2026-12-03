@@ -127,6 +127,10 @@
 
 - [done] 补充 arm 词条（2026-11-19）：`content/Glossary/arm.md`，区分多臂老虎机中的策略臂与实验设计中的实验组，补上 UCB 的直觉、代码示例、多重比较风险，并把「一次只改一个变量」改写为单因素与因子设计的取舍；接入术语表的人工智能小节。公开边界脚本 0 错误（术语表索引有 2 处既有的 `Foundation` 误报），`npm run check:content` 通过（219 个 Markdown、969 个文件）；提交 `abdafc6c` 已推送至 `v5`，Pages 工作流 `44509578720` 成功；[正式页](https://notes.gistudio.xyz/glossary/arm)与[术语表](https://notes.gistudio.xyz/glossary/)均返回 HTTP 200，2 张表、1 段代码与两条外部链接已在线核对。
 
+## Jev 并行推理
+
+- [done] 整理同状态多题与多状态批推理（2026-12-03）：区分输入复用、请求并发和省去逐词解码，核对官方单文档测试的串行基线。正文接入大语言模型索引，见[来源表](readings/jev-shared-state/source-map.md)。
+
 ## 公开页面的最小元数据
 
 每个 `content/` 下的公开 Markdown 页面必须包含：

@@ -20,6 +20,10 @@ tags:
 - [[transformer-positional-encoding|Transformer 位置编码：绝对位置、相对偏置与 RoPE]]
 - [[qwen3-8-flash-next-n-gram-embedding|Qwen3.8-Flash-Next 采用的 N-gram Embedding 是什么？]]
 
+## 推理与结构化决策
+
+- [[jev-shared-state-parallel-decisions|Jev 的并行推理：同一份数据问多题，换成多份数据会怎样？]]
+
 ## 机械可解释性
 
 - [[scaling-monosemanticity-sparse-autoencoders|Scaling Monosemanticity 如何用稀疏自编码器拆解大模型特征]]
