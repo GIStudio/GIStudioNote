@@ -20,6 +20,9 @@ verified_at: 2026-12-28
 | 纯 Markdown | <https://mappedinfo.github.io/think-series/think-in-researcher/SKILL.md> |
 | 源码 | <https://github.com/Mappedinfo/think-in-researcher> |
 
+> [!warning] 请谨慎引用
+> 本站笔记为个人整理，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 它覆盖什么
 
 10 个主题：研究问题的表述 · 选题与研究品味 · 读文献与综述 · 研究设计与实验 · 实验执行与复现 · 论文写作 · 语言与表达 · 图表与汇报 · 审稿与回复 · 科研习惯与生涯。

@@ -20,6 +20,9 @@ verified_at: 2026-12-28
 | 纯 Markdown | <https://mappedinfo.github.io/think-series/think-in-ai/SKILL.md> |
 | 源码 | <https://github.com/Mappedinfo/think-in-ai> |
 
+> [!warning] 请谨慎引用
+> 本站笔记为个人整理，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 它覆盖什么
 
 8 个主题：思想史与智能观 · 学习与泛化 · 深度学习与规模律 · 大语言模型 · 评估与可复现性 · 强化学习与决策 · 公平、可解释与安全 · 人机协作。

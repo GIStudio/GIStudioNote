@@ -20,6 +20,9 @@ verified_at: 2026-12-28
 | 纯 Markdown | <https://mappedinfo.github.io/think-series/think-in-geoai/SKILL.md> |
 | 源码 | <https://github.com/Mappedinfo/think-in-geoai> |
 
+> [!warning] 请谨慎引用
+> 本站笔记为个人整理，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 它覆盖什么
 
 10 个主题：GIScience 与空间思维 · 空间统计与不确定性 · 空间机器学习 · 遥感与地理基础模型 · 时空预测与城市计算 · 移动性与轨迹 · 众源地理数据与知识 · 地理大模型与推理 · 应用与实务 · 伦理、隐私与批判 GIS。

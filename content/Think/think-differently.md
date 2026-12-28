@@ -20,6 +20,9 @@ verified_at: 2026-12-28
 | 纯 Markdown | <https://mappedinfo.github.io/think-series/think-differently/SKILL.md> |
 | 源码 | <https://github.com/Mappedinfo/think-differently> |
 
+> [!warning] 请谨慎引用
+> 本站笔记为个人整理，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 它覆盖什么
 
 9 个主题：类比与迁移 · 跨学科案例 · 研究者与工程师 · 板凳世界观 · 学科思维方式 · 通用思维工具 · 类比的陷阱 · 跨学科实践 · 角色切换。

@@ -20,6 +20,9 @@ verified_at: 2026-12-28
 | 纯 Markdown | <https://mappedinfo.github.io/think-series/think-in-complexity/SKILL.md> |
 | 源码 | <https://github.com/Mappedinfo/think-in-complexity> |
 
+> [!warning] 请谨慎引用
+> 本站笔记为个人整理，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 它覆盖什么
 
 11 个主题：复杂系统基础 · 网络科学基础 · 网络上的动力学 · 高阶、多层与时变网络 · 临界、标度与幂律 · 混沌、分形与非线性动力学 · 复杂适应系统与多主体建模 · 集体行为 · 复杂性测度与信息论 · 跨领域应用 · 图神经网络与复杂系统建模。

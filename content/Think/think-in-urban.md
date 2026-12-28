@@ -20,6 +20,9 @@ verified_at: 2026-12-28
 | 纯 Markdown | <https://mappedinfo.github.io/think-series/think-in-urban/SKILL.md> |
 | 源码 | <https://github.com/Mappedinfo/think-in-urban> |
 
+> [!warning] 请谨慎引用
+> 本站笔记为个人整理，可能存在更新不及时、解释能力有限或错误；请谨慎使用，关键论点请回到原始文献自行求证。
+
 ## 它覆盖什么
 
 11 个主题：城市作为复杂系统 · 集聚经济与城市经济学 · 规划思想与历史 · 城市社会、权力与公平 · 土地利用与交通 · 住房、隔离与绅士化 · 邻里、健康与社会 · 城市设计与公共空间 · 环境、气候与可持续 · 城市数据、模型与智慧城市 · 中国城市化。
