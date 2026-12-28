@@ -43,6 +43,7 @@ tags:
 - [[Writing/good-research-question-development|四阶段研究问题形成方法]]
 - [[Sustainability/SDG/index|联合国可持续发展目标]]
 - [[Anywriting/index|随笔与未定型思考]]
+- [[Think/index|Think in X：学科判断力的方法论（六个 skill）]]
 
 ## 内容边界
 
