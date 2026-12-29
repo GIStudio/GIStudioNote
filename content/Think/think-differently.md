@@ -25,7 +25,7 @@ verified_at: 2026-12-28
 
 ## 它覆盖什么
 
-9 个主题：类比与迁移 · 跨学科案例 · 研究者与工程师 · 板凳世界观 · 学科思维方式 · 通用思维工具 · 类比的陷阱 · 跨学科实践 · 角色切换。
+10 个主题：研究范式与学科地图 · 类比与迁移 · 跨学科案例 · 研究者与工程师 · 板凳世界观 · 学科思维方式 · 通用思维工具 · 类比的陷阱 · 跨学科实践 · 角色切换。
 
 招牌模板：**跨学科三问**——① 别处见过吗？② 这是科学问题还是工程问题？③ 我以什么角色在回答？
 
@@ -57,6 +57,7 @@ verified_at: 2026-12-28
 
 **科研哲学与方法**
 
+- [[Think/research-map-differently|跨学科研究范式与学科地图（详细解析）]]
 - [[awesome-autonomous-geoai/research-philosophy|Research Philosophy：Autonomous GeoAI 科研哲学]]
 - [[awesome-autonomous-geoai/research-philosophy-summary-zh|Research Philosophy 中文综合与延伸解读]]
 - [[Writing/good-research-question-development|从好奇到可检验问题：四阶段研究问题形成方法]]

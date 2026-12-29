@@ -6,7 +6,7 @@ tags:
   - 方法论
   - 判断力
   - 索引
-verified_at: 2026-12-28
+verified_at: 2026-12-29
 ---
 
 # Think in X：学科判断力与方法论
@@ -37,6 +37,18 @@ GIStudioNote 是**知识底座**：把概念讲透，补上模型可能不了解
 - [[Think/think-in-complexity|Think in Complexity · 复杂科学]] — 复杂网络、涌现、临界、网络动力学
 - [[Think/think-differently|Think in Differently · 跨学科思维]] — 类比迁移、研究者 vs 工程师、板凳世界观
 - [[Think/think-in-data|Think in Data · 数据判断力]] — 数据集构建、评价与使用；数据越多越好吗；数据局限；中国地理数据与标准版图
+
+## 学科研究地图（范式 · 框架 · 流程 · 数据 · 方法 · 指标）
+
+每个 skill 都有 `references/research-paradigms.md` 精简地图（7 维速览），本站是它的详细解析：
+
+- [[Think/research-map-ai|Think in AI 研究地图]] — 符号/连接/概率/RL/大模型等范式，流程、数据、方法、指标
+- [[Think/research-map-urban|Think in Urban 研究地图]] — 城市经济学、社会学、规划、生态、复杂系统等范式与计量/案例方法
+- [[Think/research-map-geoai|Think in GeoAI 研究地图]] — GIScience、遥感、空间统计/ML、地理基础模型与空间验证
+- [[Think/research-map-researcher|Think in Researcher 研究地图]] — 定量/定性/混合/设计科学/批判等取向与科研流程
+- [[Think/research-map-complexity|Think in Complexity 研究地图]] — 复杂系统、网络科学、统计物理、非线性动力学、ABM
+- [[Think/research-map-differently|Think Differently 研究地图]] — 跨学科范式、研究框架、类比迁移流程与评价
+- [[Think/research-map-data|Think in Data 研究地图]] — 数据科学、测量、批判数据研究、数据治理与数据生命周期
 
 ## 外部入口
 
